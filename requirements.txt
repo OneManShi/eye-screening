@@ -1,0 +1,12 @@
+mediapipe>=0.10
+opencv-python>=4.8
+numpy
+pillow
+
+# Web 后端（Vue 前端的 API 服务）
+fastapi
+uvicorn
+python-multipart
+
+# 旧版 Gradio 界面（可选，app.py）
+gradio>=4.0

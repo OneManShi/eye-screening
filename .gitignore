@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# 前端
+frontend/node_modules/
+frontend/dist/
+
+# 检测模型（首次运行自动下载，约 4MB）
+eyescreen/models/
+
+# 运行产物
+筛查结果/
+**/筛查结果*/
+
+# 本地测试照片
+testpics/
+
+# 编辑器 / 系统
+.vscode/
+.idea/
+.claude/
+Thumbs.db
+.DS_Store
